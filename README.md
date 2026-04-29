@@ -381,7 +381,7 @@ Final genre prediction
 
 The app can scan a genre-organized dataset and show the number of audio files available in each class.
 
-![Inspect Dataset Page](images/Screenshot 2026-04-29 180455.png)
+![Inspect Dataset Page](docs/images/inspect_dataset_page.png)
 
 ### Genre Prediction
 
