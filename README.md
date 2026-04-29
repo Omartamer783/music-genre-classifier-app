@@ -1,4 +1,3 @@
-
 # Music Genre Classifier App
 
 A Python machine-learning application for classifying music genres from audio files.
@@ -9,9 +8,9 @@ The application is designed around the GTZAN music genre dataset, where each tra
 
 ## Why this project exists
 
-Music collections often contain tracks with missing, inconsistent, or incorrect genre labels. This project provides a simple tool for training and using an audio classification model that can predict the most likely genre of a song based on its audio signal.
+Music collections can contain tracks with missing, inconsistent, or incorrect genre labels. This project provides a simple tool for training and using an audio classification model that can predict the most likely genre of a song based on its audio signal.
 
-The project focuses on making the machine-learning workflow reusable and easy to run outside of a notebook environment.
+The project focuses on making the machine-learning workflow reusable, organized, and easy to run as a standalone application.
 
 ## Features
 
@@ -25,6 +24,20 @@ The project focuses on making the machine-learning workflow reusable and easy to
 - Average predictions across audio segments for more stable results
 - Use the project through either a CLI or Streamlit GUI
 - Run preprocessing tests with `pytest`
+
+## Application Screenshots
+
+### Dataset Inspection
+
+The app can scan a genre-organized dataset and show the number of audio files available in each class.
+
+![Inspect Dataset Page](docs/images/inspect_dataset_page.png)
+
+### Genre Prediction
+
+After training or loading a saved model, the app can classify an uploaded audio file and display the predicted genre with class probabilities.
+
+![Predict Genre Page](docs/images/predict_genre_page.png)
 
 ## Project Structure
 
@@ -47,6 +60,10 @@ music-genre-classifier-app/
 ├── examples/
 │   ├── sample_dataset_layout.md
 │   └── quick_predict.py
+├── docs/
+│   └── images/
+│       ├── inspect_dataset_page.png
+│       └── predict_genre_page.png
 ├── requirements.txt
 ├── pyproject.toml
 └── .gitignore
