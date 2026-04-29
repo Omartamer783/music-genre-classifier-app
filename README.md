@@ -375,7 +375,19 @@ Averaged probabilities
     ↓
 Final genre prediction
 ```
+## Application Screenshots
 
+### Dataset Inspection
+
+The app can scan a genre-organized dataset and show the number of audio files available in each class.
+
+![Inspect Dataset Page](docs/images/inspect_dataset_page.png)
+
+### Genre Prediction
+
+After training or loading a saved model, the app can classify an uploaded audio file and display the predicted genre with class probabilities.
+
+![Predict Genre Page](docs/images/predict_genre_page.png)
 ## Future Improvements
 
 Possible improvements include:
